@@ -11,7 +11,7 @@ Buraya önceden gösterdiğim [fonksiyonlarla](https://github.com/codekafasi/VCM
 ```squirrel
 function onPlayerJoin( player )
 {
- SendDataToClient( player, 1 , player.Cash ); // Oyuncu sunucuya girince cliente oyuncunun bilgilerini gönderiyoruz şuan bitti 👍 
+ SendDataToClient( player, 1, player.Cash ); // Oyuncu sunucuya girince cliente oyuncunun bilgilerini gönderiyoruz şuan bitti 👍 
  Message(""+player.Cash); // Ben herzaman bilgi doğrumu diye böyle bir şey yaparım bunu koymanıza gerek yok
 }
 ```
