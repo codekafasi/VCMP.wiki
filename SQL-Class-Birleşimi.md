@@ -172,3 +172,6 @@ function SifreKontrol( player )
  else return 0; // yoksa bişi yapmaz
  }
  ```
+
+## Artık hazırız girdim kayıt oldum ve verimerkezine bilgiler gitti
+![](https://i.imgur.com/FgEm5gU.png)
