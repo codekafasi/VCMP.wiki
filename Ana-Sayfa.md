@@ -1,1 +1,0 @@
-Github'da biraz yeniyim paylaşımlar bitince adam edicem ana sayfayı
