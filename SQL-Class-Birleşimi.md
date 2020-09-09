@@ -6,7 +6,7 @@
 
 SQL plugininin sunucuya eklediğimizi kontrol edelim
 
-![](https://i.imgur.com/zO5XDjq.png)
+![](https://i.imgur.com/aZziDNU.png)
 
 varmış 👍 
 
