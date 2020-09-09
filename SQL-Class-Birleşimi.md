@@ -97,6 +97,7 @@ if(q) // Verimerkezinde eşleşme bulunduysa oyuncunun nickiyle
  {
 MessagePlayer("Kayit olmak icin /kayit",player); // Oyuncuya kayıt olması için mesaj gönderiyoruz
 }
+ FreeSQLQuery(q); // Saldık 
 } 
 
 ```
