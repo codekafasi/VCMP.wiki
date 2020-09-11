@@ -113,8 +113,8 @@ function onPlayerCommand( player, cmd, text )
   // /komut `asd asd asd asd` burda text değeri `asd asd asd asd`'ye eşittir
   else 
   {
-  local password = SHA256(text); // Şifreleme türü
-  QuerySQL( db, "INSERT INTO hesaplar ( Nick, Password, Para ) VALUES ( '" + escapeSQLString(player.Name) + "','" + password + "', '" + 0 + "' )" ); // Bilgileri verimerkezine gönderiyoruz kaydetsin diye
+  local sifren = SHA256(text); // Şifreleme türü
+  QuerySQL( db, "INSERT INTO hesaplar ( Nick, Sifre, Para ) VALUES ( '" + escapeSQLString(player.Name) + "','" + sifren + "', '" + 0 + "' )" ); // Bilgileri verimerkezine gönderiyoruz kaydetsin diye
   MessagePlayer("Kayitiniz onaylandi, Sifreniz: [#ffffff]"+text+"",player);
   // Değerleri eşitliyoruz
   player.Cash = hesap[ player.ID ].para;
